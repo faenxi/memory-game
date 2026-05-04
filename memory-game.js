@@ -12,7 +12,6 @@ const DIFFICULTY_TIMES = {
   hard:   1 * 60,  // 1 хвилина
 };
 
-// Набір карток (emoji + мітка)
 const CARD_POOL = [
   { emoji: '🦁', label: 'Lion' },
   { emoji: '🐯', label: 'Tiger' },
@@ -23,7 +22,7 @@ const CARD_POOL = [
   { emoji: '🐸', label: 'Frog' },
   { emoji: '🦜', label: 'Parrot' },
   { emoji: '🦩', label: 'Flamingo' },
-  { emoji: '🦭', label: 'Seal' },
+  { emoji: '🐖', label: 'Pig' },
   { emoji: '🐙', label: 'Octopus' },
   { emoji: '🦑', label: 'Squid' },
   { emoji: '🐬', label: 'Dolphin' },
